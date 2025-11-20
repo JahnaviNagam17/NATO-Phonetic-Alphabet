@@ -4,3 +4,4 @@ This project converts any word entered by the user into the NATO phonetic alphab
 For example, "HELLO" becomes:
 
 ['Hotel', 'Echo', 'Lima', 'Lima', 'Oscar']
+
